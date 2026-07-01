@@ -1,0 +1,11 @@
+# Entornos virtuales
+venv/
+
+# Archivos compilados
+__pycache__/
+*.pyc
+.env
+
+# Carpetas de datos y artefactos
+.vscode/
+storage/

@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Manualito",
+    "slug": "manualito-frontend",
+    "scheme": "manualito",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
